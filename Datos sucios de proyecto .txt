@@ -1,0 +1,101 @@
+ID,Titulo,Precio,Moneda,Provincia,Municipio,Telefono,WhatsApp,Vistas,Promocionado,Fecha_Actualizacion,Link
+56120734,Carro en venta BESTUNE,28500,USD,Consolación del Sur,Playa,+53 54058760,True,296,False,2026-10-14T21:26:34.113Z,https://www.revolico.com/item/carro-en-venta-bestune-56120734
+58135209,KIA RIO NITIDO 2019🔥54006023,16500,USD,Consolación del Sur,Boyeros,+53 54006023,True,1,False,2026-10-14T21:23:04.687Z,https://www.revolico.com/item/kia-rio-nitido-201954006023-58135209
+58068141,Venta Peugeot 307 (Familiar) del 2007,14500,USD,Consolación del Sur,Playa,+53 52542786,True,59,False,2026-10-14T21:21:27.297Z,https://www.revolico.com/item/venta-peugeot-307-familiar-del-2007-58068141
+57413993,Bestune 2026 100% electrico Nuevo 0km,34000,USD,Consolación del Sur,Cerro,+53 52904872,True,104,False,2026-10-14T21:15:52.644Z,https://www.revolico.com/item/bestune-2026-100-electrico-nuevo-0km-57413993
+52651826,Mercedes Benz C300e 2022 híbrido gasolina y electrico.,80000,USD,Consolación del Sur,Cerro,+53 52904872,True,862,False,2026-10-14T21:15:44.840Z,https://www.revolico.com/item/mercedes-benz-c300e-2022-hibrido-gasolina-y-electrico-52651826
+58134919,"🚘 ¡HYUNDAI SONATA 2021 EN VENTA! 🚘  🔥 Elegancia, potencia y confort en un solo vehículo.  Se vende Hyundai Sonata año",1,USD,Consolación del Sur,Habana Vieja,+53 58621700,True,1,False,2026-10-14T21:10:52.012Z,https://www.revolico.com/item/hyundai-sonata-2021-en-venta-elegancia-potencia-y-confort-en-un-solo-vehiculo-se-vende-hyundai-sonata-ano-58134919
+57750691,Carro eléctrico Hyundai 💫,39,USD,Consolación del Sur,Plaza,+53 54697762,True,10,False,2026-10-14T20:47:23.664Z,https://www.revolico.com/item/carro-electrico-hyundai-57750691
+58134370,Carro disponible para botal es combro y llevar Relleno,,,Consolación del Sur,Playa,+53 50602133,True,1,False,2026-10-14T20:41:39.950Z,https://www.revolico.com/item/carro-disponible-para-botal-es-combro-y-llevar-relleno-58134370
+56068744,VENDO LADA MODELO 2107,6000,USD,Consolación del Sur,Playa,+53 55012962,True,1024,False,2026-10-14T20:41:31.756Z,https://www.revolico.com/item/vendo-lada-modelo-2107-56068744
+56068079,VENDO LADA MODELO 2103 ORIGINAL EN OPTIMAS CONDICIONES...,8000,USD,Consolación del Sur,Playa,+53 55012962,True,671,False,2026-10-14T20:41:30.764Z,https://www.revolico.com/item/vendo-lada-modelo-2103-original-en-optimas-condiciones-56068079
+58003281,MG Zs en venta,30000,USD,Consolación del Sur,Arroyo Naranjo,+53 52539297,True,11,False,2026-10-14T20:25:42.747Z,https://www.revolico.com/item/mg-en-venta-58003281
+58134079,Hyundai Santa Fe Calligraphy   Año: 2022 Híbrido Millas: 62.000 ✨ ⚙️ Motor: 2.0 🔥,33500,USD,Consolación del Sur,Cerro,+53 53990035,True,1,False,2026-10-14T20:25:33.898Z,https://www.revolico.com/item/hyundai-santa-fe-calligraphy-ano-2022-hibrido-millas-62000-motor-20-58134079
+58134007,En 25 mil vendo VANS MAXUS G10 del año 2023 de gasolina con 53 mil kilómetros recorridos fotos al WhatsApp 63275756,25,USD,Consolación del Sur,Playa,+53 63275756,True,1,False,2026-10-14T20:21:59.867Z,https://www.revolico.com/item/en-25-mil-vendo-vans-maxus-g10-del-ano-2023-de-gasolina-con-53-mil-kilometros-recorridos-fotos-al-whatsapp-63275756-58134007
+56587284,Carro con confort,22000,USD,Consolación del Sur,Diez de Octubre,+53 55004679,True,285,False,2026-10-14T20:19:01.732Z,https://www.revolico.com/item/carro-con-confort-56587284
+58052410,VW,45,USD,Consolación del Sur,Guanabacoa,+53 55701017,True,20,False,2026-10-14T20:17:26.820Z,https://www.revolico.com/item/vw-58052410
+58024753,Volkswagen Tiguan. vw,43000,USD,Consolación del Sur,Guanabacoa,+53 55701017,True,16,False,2026-10-14T20:17:25.823Z,https://www.revolico.com/item/volkswagen-tiguan-vw-58024753
+58133439,En venta Mercedes Benz GLA200,40000,USD,Consolación del Sur,Boyeros,+53 52579174,True,1,False,2026-10-14T19:56:29.475Z,https://www.revolico.com/item/en-venta-mercedes-benz-gla200-58133439
+58133375,Se vende Plymouth del 50,7000,USD,Consolación del Sur,San Miguel del Padrón,+53 52892097,True,9,False,2026-10-14T19:52:44.258Z,https://www.revolico.com/item/se-vende-plymouth-del-50-58133375
+53774467,Vendo SEAT Toledo año 91.,7500,USD,Consolación del Sur,San Miguel del Padrón,+53 54483020,True,1169,False,2026-10-14T19:41:14.706Z,https://www.revolico.com/item/vendo-seat-toledo-ano-91-53774467
+58133098,Auto en venta,12000,USD,Consolación del Sur,Plaza,+53 59775829,True,10,False,2026-10-14T19:38:18.473Z,https://www.revolico.com/item/auto-en-venta-58133098
+57695369,Carro. Marca OPEL del 60,10000,USD,Consolación del Sur,Habana del Este,+53 53326676,True,72,False,2026-10-14T19:38:00.317Z,https://www.revolico.com/item/carro-marca-opel-del-60-57695369
+58133080,Hyundai Santa Fe 2025 y accent 2017,11111,USD,Consolación del Sur,Marianao,+52 9982240738,True,5,False,2026-10-14T19:37:36.315Z,https://www.revolico.com/item/hyundai-santa-fe-2025-y-accent-2017-58133080
+58049176,Carro,6500,USD,Consolación del Sur,Playa,+53 52524613,True,9,False,2026-10-14T19:35:01.068Z,https://www.revolico.com/item/carro-58049176
+58085076,Carro,21000,USD,Consolación del Sur,Centro Habana,+53 63690571,True,16,False,2026-10-14T19:18:56.836Z,https://www.revolico.com/item/carro-58085076
+58085052,Carro,35000,USD,Consolación del Sur,Centro Habana,+53 63690571,True,10,False,2026-10-14T19:18:48.717Z,https://www.revolico.com/item/carro-58085052
+58085029,Carro,26000,USD,Consolación del Sur,Centro Habana,+53 63690571,True,13,False,2026-10-14T19:18:41.769Z,https://www.revolico.com/item/carro-58085029
+58085015,Carro,14000,USD,Consolación del Sur,Centro Habana,+53 63690571,True,33,False,2026-10-14T19:18:32.699Z,https://www.revolico.com/item/carro-58085015
+58084992,Carro,55000,USD,Consolación del Sur,Centro Habana,+53 63690571,True,14,False,2026-10-14T19:18:25.357Z,https://www.revolico.com/item/carro-58084992
+58084687,Carro,22000,USD,Consolación del Sur,Centro Habana,+53 63690571,True,12,False,2026-10-14T19:18:18.611Z,https://www.revolico.com/item/carro-58084687
+58084934,Carro,18000,USD,Consolación del Sur,Centro Habana,+53 63690571,True,20,False,2026-10-14T19:17:31.720Z,https://www.revolico.com/item/carro-58084934
+58084910,Carro,27000,USD,Consolación del Sur,Centro Habana,+53 63690571,True,20,False,2026-10-14T19:17:22.610Z,https://www.revolico.com/item/carro-58084910
+58084880,Carro,37000,USD,Consolación del Sur,Centro Habana,+53 63690571,True,14,False,2026-10-14T19:17:15.763Z,https://www.revolico.com/item/carro-58084880
+58084790,Carro,22000,USD,Consolación del Sur,Centro Habana,+53 63690571,True,17,False,2026-10-14T19:17:08.794Z,https://www.revolico.com/item/carro-58084790
+58084815,Carro,11000,USD,Consolación del Sur,Centro Habana,+53 63690571,True,38,False,2026-10-14T19:16:55.426Z,https://www.revolico.com/item/carro-58084815
+58084722,Carro,40000,USD,Consolación del Sur,Centro Habana,+53 63690571,True,14,False,2026-10-14T19:16:30.269Z,https://www.revolico.com/item/carro-58084722
+58084772,Carro,37000,USD,Consolación del Sur,Centro Habana,+53 63690571,True,17,False,2026-10-14T19:16:22.253Z,https://www.revolico.com/item/carro-58084772
+58084740,Carro,37000,USD,Consolación del Sur,Centro Habana,+53 63690571,True,16,False,2026-10-14T19:16:12.894Z,https://www.revolico.com/item/carro-58084740
+58084663,Carro,40000,USD,Consolación del Sur,Centro Habana,+53 63690571,True,7,False,2026-10-14T19:16:05.817Z,https://www.revolico.com/item/carro-58084663
+58084643,Carro,27000,USD,Consolación del Sur,Centro Habana,+53 63690571,True,13,False,2026-10-14T19:15:51.467Z,https://www.revolico.com/item/carro-58084643
+58084623,Carro,25000,USD,Consolación del Sur,Centro Habana,+53 63690571,True,13,False,2026-10-14T19:15:36.841Z,https://www.revolico.com/item/carro-58084623
+58082339,Carro,18000,USD,Consolación del Sur,Centro Habana,+53 63690571,True,21,False,2026-10-14T19:15:27.410Z,https://www.revolico.com/item/carro-58082339
+58082006,Carro,47000,USD,Consolación del Sur,Centro Habana,+53 63690571,True,6,False,2026-10-14T19:15:18.634Z,https://www.revolico.com/item/carro-58082006
+58081983,Carro,8000,USD,Consolación del Sur,Centro Habana,+53 63690571,True,42,False,2026-10-14T19:15:11.138Z,https://www.revolico.com/item/carro-58081983
+58081938,Carro,11000,USD,Consolación del Sur,Centro Habana,+53 63690571,True,38,False,2026-10-14T19:15:02.147Z,https://www.revolico.com/item/carro-58081938
+53555145,VENDO O HAGO NEGOCIO,15000,USD,Consolación del Sur,Centro Habana,+53 50258360,True,1037,False,2026-10-14T19:12:10.275Z,https://www.revolico.com/item/especial-para-transporte-y-carga-53555145
+58081898,Carro,45000,USD,Consolación del Sur,Centro Habana,+53 63690571,True,11,False,2026-10-14T19:11:44.199Z,https://www.revolico.com/item/carro-58081898
+58081869,Carro,28000,USD,Consolación del Sur,Centro Habana,+53 63690571,True,9,False,2026-10-14T19:11:36.688Z,https://www.revolico.com/item/carro-58081869
+58081634,Carros,10000,USD,Consolación del Sur,Centro Habana,+53 63690571,True,44,False,2026-10-14T19:11:29.470Z,https://www.revolico.com/item/carros-58081634
+55353997,PLYMOUTH 57 CONVERTIBLE ORIGINAL,15,USD,Consolación del Sur,Playa,+53 53827500,True,580,False,2026-10-14T19:06:35.650Z,https://www.revolico.com/item/plymouth-57-convertible-55353997
+55358618,Jac JS2 2025,19500,USD,Consolación del Sur,Playa,+53 53827500,True,280,False,2026-10-14T19:06:19.738Z,https://www.revolico.com/item/jac-js2-2025-55358618
+56980926,AUDI RSQ8 ABT- MERCEDES/BMW KILLER,,,Consolación del Sur,Playa,+1 3059840171,True,1210,True,2026-10-14T19:04:00.558Z,https://www.revolico.com/item/audi-rsq8-abt-56980926
+58132208,Vendo Kia rio 2021,18,USD,Consolación del Sur,Guanabacoa,+53 59753190,True,4,False,2026-10-14T18:58:46.570Z,https://www.revolico.com/item/vendo-kia-rio-2021-58132208
+58084931,Lada 2107 del 2000 en circulación,8500,USD,Consolación del Sur,Habana del Este,+53 53903579,True,49,False,2026-10-14T18:56:48.624Z,https://www.revolico.com/item/lada-2107-del-2000-en-circulacion-58084931
+56177225,HYUNDAI TUCSON 2020 LIMITED 59 49 38 46 WHATSAPP,23,USD,Consolación del Sur,Arroyo Naranjo,+53 59493846,True,367,False,2026-10-14T18:55:56.438Z,https://www.revolico.com/item/hyundai-tucson-2020-limited-59-49-38-46-whatsapp-56177225
+58082267,Coqueta,210,USD,Consolación del Sur,Arroyo Naranjo,+53 63968338,True,6,False,2026-10-14T18:55:06.732Z,https://www.revolico.com/item/coqueta-58082267
+58132028,Peugeot 301 del 2018,17000,USD,Consolación del Sur,Habana del Este,+53 56571531,True,1,False,2026-10-14T18:51:17.872Z,https://www.revolico.com/item/peugeot-301-del-2018-58132028
+53346593,Camioneta Automática 4x4 del 2025 - NUEVA,38000,USD,Consolación del Sur,Diez de Octubre,+53 50373279,True,2521,False,2026-10-14T18:50:34.346Z,https://www.revolico.com/item/vendo-pickup-changan-0km-nuevo-de-fabrica-53346593
+57227980,🔥 CHEVROLET COLORADO LT 2021 🔥,33500,USD,Consolación del Sur,Arroyo Naranjo,+53 56863770,True,76,False,2026-10-14T18:41:36.634Z,https://www.revolico.com/item/chevrolet-colorado-lt-2021-57227980
+57047153,HYUNDAI IONIQ 5 2024,38000,USD,Consolación del Sur,Habana del Este,+53 56863770,True,35,False,2026-10-14T18:41:32.645Z,https://www.revolico.com/item/hyundai-ioniq-5-2024-57047153
+56761045,Daewoo,11000,USD,Consolación del Sur,Arroyo Naranjo,+53 63968338,True,77,False,2026-10-14T18:39:24.832Z,https://www.revolico.com/item/daewoo-56761045
+56724970,Daewoo,11000,USD,Consolación del Sur,Arroyo Naranjo,+53 63968338,True,115,False,2026-10-14T18:36:29.967Z,https://www.revolico.com/item/daewoo-56724970
+58131615,*Hyundai Santa Fe Calligraphy 🔥*,33900,USD,Consolación del Sur,Centro Habana,+53 56635970,True,1,False,2026-10-14T18:35:14.271Z,https://www.revolico.com/item/hyundai-santa-fe-calligraphy-58131615
+58131555,🚘🔥MG ZS 2025 🔥🚘,24500,USD,Minas de Matahambre,Matanzas,+53 56635970,True,1,False,2026-10-14T18:32:49.619Z,https://www.revolico.com/item/mg-zs-2025-58131555
+57846258,*Hyundai Santa Fe Calligraphy🔥*  Año: 2022 Hibrido ✳️ Millas: 62.000 ✨,33500,USD,Consolación del Sur,Centro Habana,+53 63690571,True,35,False,2026-10-14T18:31:25.185Z,https://www.revolico.com/item/hyundai-santa-fe-calligraphy-ano-2022-hibrido-millas-62000-57846258
+50792415,EL SUPER CARGADOR DE CARRO PARA MOVIL. NO TE QUEDES SIN CARGA EN EL MOVIL. MENSAJERIA ADICIONAL,8,USD,Consolación del Sur,Cerro,+53 59578775,True,226,False,2026-10-14T18:30:01.347Z,https://www.revolico.com/item/el-super-cargador-de-carro-para-movil-no-te-quedes-sin-carga-en-el-movil-mensajeria-adicional-50792415
+58131426,✨ HONDA ACCORD SPORT 2022 ✨,27500,USD,Consolación del Sur,Centro Habana,+53 56635970,True,1,False,2026-10-14T18:28:08.380Z,https://www.revolico.com/item/honda-accord-sport-2022-58131426
+56818767,Hyunday Santa Fe  2017,20000,USD,Consolación del Sur,Cerro,+53 52904872,True,196,False,2026-10-14T18:17:14.815Z,https://www.revolico.com/item/hyunday-tucson-2021-ultimate-37-mil-millastucson-2021-ultimate-37-mil-millas-56818767
+54512008,Ioniq 5. Limited. 2024. 18 mil  millas,41000,USD,Consolación del Sur,Cerro,+53 52904872,True,268,False,2026-10-14T18:16:08.862Z,https://www.revolico.com/item/hyundai-santa-fe-2016-pintura-de-fabrica-54512008
+58131058,CHEVROLET,3500,USD,Consolación del Sur,Centro Habana,+53 55672240,True,8,False,2026-10-14T18:15:24.338Z,https://www.revolico.com/item/chevrolet-58131058
+56818664,Hyundai IONIQ 5 SE del 2025  4 mil millas,35000,USD,Consolación del Sur,Cerro,+53 52904872,True,59,False,2026-10-14T18:14:19.172Z,https://www.revolico.com/item/hyundai-ioniq-5-sel-2025-2600-millas-56818664
+53064140,Toyota Corolla 2023,34000,USD,Consolación del Sur,Cerro,+53 52904872,True,378,False,2026-10-14T18:14:12.048Z,https://www.revolico.com/item/toyota-corolla-2023-53064140
+54836784,🚗Se vende auto Peugeot 205 / Carro en Venta Peugeot 205 impecable‼️/ 📱 5 0638638,7500,USD,Consolación del Sur,Cerro,+53 52525610,True,766,False,2026-10-14T18:12:32.760Z,https://www.revolico.com/item/se-vende-auto-peugeot-205-carro-en-venta-peugeot-205-impecable-5-0638638-54836784
+57688308,Foton Toano 19 plazas motor cumi,54,USD,Consolación del Sur,Cerro,+53 52904872,True,137,False,2026-10-14T18:11:28.517Z,https://www.revolico.com/item/mercedes-c200-automatico-2016-57688308
+57826897,Hyundai Santa Fe 2017 automático,20000,USD,Consolación del Sur,Cerro,+53 52904872,True,89,False,2026-10-14T18:11:21.690Z,https://www.revolico.com/item/kia-rio-2020-automatico-pintura-de-fabrica-57826897
+57875714,Audi e-tron GT performance  2023 con 23 mil millas,95000,USD,Consolación del Sur,Cerro,+53 52904872,True,84,False,2026-10-14T18:10:48.766Z,https://www.revolico.com/item/audi-e-tron-gt-performance-plus-2023-con-23-mil-millas-57875714
+57996080,"En venta o se pone dinero arriba para subir , contactar por WhatsApp +1 786-482-3717",3300,USD,Consolación del Sur,San Miguel del Padrón,+1 7864823717,True,150,False,2026-10-14T18:08:35.812Z,https://www.revolico.com/item/en-venta-o-se-pone-dinero-arriba-para-subir-contactar-por-whatsapp-1-786-482-3717-57996080
+57572498,Hyundai elantra 2019,20500,USD,Consolación del Sur,Plaza,+53 55654396,True,42,False,2026-10-14T18:08:28.807Z,https://www.revolico.com/item/hyundai-elantra-2019-57572498
+57727927,Carro marca Daewoo,11000,USD,Consolación del Sur,Diez de Octubre,+53 63968338,True,37,False,2026-10-14T18:06:07.407Z,https://www.revolico.com/item/carro-marca-daewoo-57727927
+58130776,Polako,3000,USD,Artemisa,Holguín,+53 59076017,True,7,False,2026-10-14T18:04:34.988Z,https://www.revolico.com/item/polako-58130776
+57683972,Daewoo Nexia,11000,USD,Consolación del Sur,Diez de Octubre,+53 63968338,True,34,False,2026-10-14T18:00:26.700Z,https://www.revolico.com/item/daewoo-nexia-57683972
+56461394,Hyundai Tucson 2018,23000,USD,Consolación del Sur,La Lisa,+53 56953635,True,138,False,2026-10-14T17:57:40.744Z,https://www.revolico.com/item/hyundai-tucson-2018-56461394
+55928448,Cambio o vendo Hyundai Accent,5000,USD,Consolación del Sur,Diez de Octubre,+53 53999090,True,347,False,2026-10-14T17:55:51.975Z,https://www.revolico.com/item/hyundai-accent-55928448
+58002644,HYUNDAY 2026,90000,USD,Consolación del Sur,Centro Habana,+53 50514055,True,32,False,2026-10-14T17:55:40.985Z,https://www.revolico.com/item/hyunday-2026-58002644
+58046815,Moscovich 2140,1,USD,Consolación del Sur,Diez de Octubre,+53 52496885,True,50,False,2026-10-14T17:53:20.612Z,https://www.revolico.com/item/moscovich-2140-58046815
+57851064,Autos Chevrolet 2021 y Hyundai,34000,USD,Los Palacios,Los Palacios,+53 56892295,True,21,False,2026-10-14T17:49:59.269Z,https://www.revolico.com/item/autos-chevrolet-2021-y-hyundai-57851064
+58130408,❤️ GRAN I10 2020 CARRO AL DETALLE AIRE QUE PELA ❤️,15500,USD,Consolación del Sur,Diez de Octubre,+53 51954463,True,10,False,2026-10-14T17:47:45.740Z,https://www.revolico.com/item/gran-i10-2020-carro-al-detalle-aire-que-pela-58130408
+58130388,❤️ GRAN I10 AUTOMATICO AÑO 2019 NO TIENE DETALLE NI DE PINTIRA NI CHAPISTERIA TODO AL 100 AIRE QUE PELA ❤️,15500,USD,Consolación del Sur,Diez de Octubre,+53 51954463,True,1,False,2026-10-14T17:46:32.234Z,https://www.revolico.com/item/gran-i10-automatico-ano-2019-no-tiene-detalle-ni-de-pintira-ni-chapisteria-todo-al-100-aire-que-pela-58130388
+57144974,"*🔥 Hyundai Elantra 2019* ⛽️ Gasolina 🔆 60,704 millas 💰 $22,000 USD 📍 Arroyo Naranjo, Reparto Capri  ✨ Cómodo, modern",22000,USD,Consolación del Sur,Habana del Este,+53 54137030,True,46,False,2026-10-14T17:45:37.904Z,https://www.revolico.com/item/hyundai-elantra-2019-gasolina-60704-millas-21000-usd-arroyo-naranjo-reparto-capri-comodo-modern-57144974
+58084129,🚗🔥 ¡OPORTUNIDAD! HYUNDAI ATOS 2009 EN VENTA 🔥🚗,,,Consolación del Sur,Plaza,+53 55102257,True,43,False,2026-10-14T17:41:01.966Z,https://www.revolico.com/item/oportunidad-hyundai-atos-2009-en-venta-58084129
+58130258,Lada 1600. Unico dueño,5.5,USD,Consolación del Sur,Guanabacoa,+53 55433599,True,10,False,2026-10-14T17:40:04.159Z,https://www.revolico.com/item/lada-1600-unico-dueno-58130258
+57493941,Daewoo,11000,USD,Consolación del Sur,Diez de Octubre,+53 63968338,True,36,False,2026-10-14T17:31:59.967Z,https://www.revolico.com/item/daewoo-57493941
+58104068,🚗🔥 ¡EN VENTA HYUNDAI ATOS 2009! 🔥,10000,USD,Consolación del Sur,Plaza,+53 55102257,True,17,False,2026-10-14T17:29:55.996Z,https://www.revolico.com/item/en-venta-hyundai-atos-2009-58104068
+57493953,Daewoo Nexia,11000,USD,Consolación del Sur,Diez de Octubre,+53 63968338,True,31,False,2026-10-14T17:29:52.143Z,https://www.revolico.com/item/daewoo-nexia-57493953
+57371904,HYUNDAI SANTA FE SE 2024,37000,USD,Consolación del Sur,Centro Habana,+53 56276037,True,55,False,2026-10-14T17:27:57.240Z,https://www.revolico.com/item/hyundai-santa-fe-se-2024-57371904
+57372122,HYUNDAI SANTA FE CALLIGRAPHY 2023,36500,USD,Consolación del Sur,Centro Habana,+53 56276037,True,24,False,2026-10-14T17:27:57.163Z,https://www.revolico.com/item/hyundai-santa-fe-calligraphy-2023-57372122
+58076404,"🚘 ¡HYUNDAI SONATA 2021 EN VENTA! 🚘  🔥 Elegancia, potencia y confort en un solo vehículo.  Se vende Hyundai Sonata año",28000,USD,Consolación del Sur,Arroyo Naranjo,+53 55420780,True,6,False,2026-10-14T17:22:37.641Z,https://www.revolico.com/item/hyundai-sonata-2021-en-venta-elegancia-potencia-y-confort-en-un-solo-vehiculo-se-vende-hyundai-sonata-ano-58076404
+58049258,CAMIÓN CHEVROLET CLÁSICO - Perfecto para mudanzas o cargar mercancía,16000,USD,Consolación del Sur,Arroyo Naranjo,+53 55420780,True,44,False,2026-10-14T17:22:30.927Z,https://www.revolico.com/item/camion-chevrolet-clasico-perfecto-para-mudanzas-o-cargar-mercancia-58049258
+57075090,Fiat Punto 1997 Diésel Original en buenas condiciones Soy Dueño,7500,USD,Consolación del Sur,La Lisa,+53 59314625,True,306,False,2026-10-14T17:18:40.901Z,https://www.revolico.com/item/fiat-punto-1997-diesel-original-en-buenas-condiciones-soy-dueno-57075090
+57403879,Carrocería completa de Dodge 53 hecha nueva completa al detalle,1,USD,Guane,San Cristóbal,+53 52573693,True,161,False,2026-10-14T17:18:28.413Z,https://www.revolico.com/item/carroceria-completa-de-dodge-53-hecha-nueva-completa-al-detalle-57403879
+58012240,VW ID6 X Pro 2023 100% Electrico New..5mil km,43000,USD,Consolación del Sur
